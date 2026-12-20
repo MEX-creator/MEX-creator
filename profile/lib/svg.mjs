@@ -54,8 +54,10 @@ export function validateSvg(svg) {
     issues.push(`XML: ${ok.err?.msg || 'invalid'} (line ${ok.err?.line})`);
   }
   if (!svg.includes('xmlns="http://www.w3.org/2000/svg"')) issues.push('Missing SVG namespace');
-  if (/undefined|NaN|\[object Object\]/.test(svg)) {
-    const m = svg.match(/.{0,40}(undefined|NaN|\[object Object\]).{0,40}/);
+  // Test the markup only: embedded base64 font data can contain the text "NaN" by chance.
+  const markup = svg.replace(/<style>[\s\S]*?<\/style>/g, '');
+  if (/undefined|NaN|\[object Object\]/.test(markup)) {
+    const m = markup.match(/.{0,40}(undefined|NaN|\[object Object\]).{0,40}/);
     issues.push(`Bad value in SVG: ${m ? m[0].trim() : ''}`);
   }
   if (!/@keyframes/.test(svg)) issues.push('No animation keyframes');
