@@ -63,7 +63,7 @@ const add = (e) => entries.push(e);
 add({
   name: 'header',
   w: 1280,
-  h: 420,
+  h: 520,
   T: 13,
   layout: 'full',
   alt: `${displayName} — ${config.role || 'developer'}${config.location ? ', ' + config.location : ''}`,

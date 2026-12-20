@@ -3,7 +3,7 @@
   "hideLanguages": ["TypeScript", "JavaScript", "CSS", "C"],
   "headerName": "AERAKI",
   "name": "Mohamed Aeraki",
-  "role": "AI automation builder & digital infrastructure student",
+  "role": "Aspiring AI engineer & automation builder",
   "location": "Fnideq, Morocco",
   "about": [
     {
@@ -11,11 +11,11 @@
       "date": "today"
     },
     {
-      "message": "Learning Cisco networking: VLANs, OSPF and AAA at ISMO OFPPT",
+      "message": "Shipped evalkit: Python harness to test and compare LLM outputs",
       "date": "this week"
     },
     {
-      "message": "Shipped FRIDAY: a gesture-controlled spatial OS concept",
+      "message": "Shipped FRIDAY: a gesture-controlled spatial OS concept for AI glasses",
       "date": "last month"
     },
     {

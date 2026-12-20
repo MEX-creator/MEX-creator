@@ -34,7 +34,7 @@ const BASE = {
 export function makeTheme(mode) {
   const base = BASE[mode] || BASE.light;
   const t = { ...base, mode, dark: mode === 'dark' };
-  // Seven shades of the accent for the photo. Background cells stay empty.
-  t.photo = Array.from({ length: 7 }, (_, i) => mix(base.card, base.photoTarget, 0.22 + i * 0.13));
+  // Ten shades of the accent for the photo, from very light to full accent. Background cells stay empty.
+  t.photo = Array.from({ length: 10 }, (_, i) => mix(base.card, base.photoTarget, 0.16 + i * 0.093));
   return t;
 }

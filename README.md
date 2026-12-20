@@ -4,7 +4,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-<img alt="Mohamed Aeraki — AI automation builder &amp; digital infrastructure student, Fnideq, Morocco" src="profile/cards/header-light.svg" width="100%">
+<img alt="Mohamed Aeraki — Aspiring AI engineer &amp; automation builder, Fnideq, Morocco" src="profile/cards/header-light.svg" width="100%">
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
@@ -19,7 +19,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-<img alt="GitHub stats: 48 commits, 0 pull requests, 0 issues, 8 stars, 10 repos" src="profile/cards/stats-light.svg" width="49%">
+<img alt="GitHub stats: 45 commits, 0 pull requests, 0 issues, 8 stars, 9 repos" src="profile/cards/stats-light.svg" width="49%">
 </picture> <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
@@ -28,7 +28,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-<img alt="Contribution graph for the last year: 58 contributions, longest streak 2 days" src="profile/cards/streak-light.svg" width="100%">
+<img alt="Contribution graph for the last year: 54 contributions, longest streak 2 days" src="profile/cards/streak-light.svg" width="100%">
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">

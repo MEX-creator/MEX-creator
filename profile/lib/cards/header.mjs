@@ -43,14 +43,15 @@ const GLYPHS = {
   9: ['01110', '10001', '10001', '01111', '00001', '00010', '01100'],
 };
 
-const GRID = 40;
+const GRID = 56;
+const SHADES = 10;
 
 function lumOf([r, g, b]) {
   return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
 }
 
 /**
- * Read the photo with sharp. Returns 40x40 cells: -1 for plain background, 0..6 for face shades.
+ * Read the photo with sharp. Returns GRID x GRID cells: -1 for plain background, 0..9 for face shades.
  * Returns null when there is no photo; the card then draws a soft placeholder mosaic.
  */
 export async function loadPhoto(file) {
@@ -58,7 +59,8 @@ export async function loadPhoto(file) {
   try {
     const { data } = await sharp(file)
       .rotate()
-      .resize(GRID, GRID, { fit: 'cover', position: sharp.strategy.attention })
+      .resize(GRID, GRID, { fit: 'cover', position: sharp.strategy.attention, kernel: 'lanczos3' })
+      .sharpen({ sigma: 1 })
       .flatten({ background: '#ffffff' })
       .removeAlpha()
       .raw()
@@ -69,18 +71,16 @@ export async function loadPhoto(file) {
       return [data[i], data[i + 1], data[i + 2]];
     };
 
-    // Average the four corners to estimate the plain background colour.
+    // Average the top corners to estimate the plain background colour.
     let bg = [0, 0, 0];
     let cnt = 0;
     for (const [cx, cy] of [
       [0, 0],
       [GRID - 1, 0],
-      [0, GRID - 1],
-      [GRID - 1, GRID - 1],
     ]) {
-      for (let dy = 0; dy < 3; dy++) {
-        for (let dx = 0; dx < 3; dx++) {
-          const p = px(cx === 0 ? dx : cx - dx, cy === 0 ? dy : cy - dy);
+      for (let dy = 0; dy < 4; dy++) {
+        for (let dx = 0; dx < 4; dx++) {
+          const p = px(cx === 0 ? dx : cx - dx, dy);
           bg[0] += p[0];
           bg[1] += p[1];
           bg[2] += p[2];
@@ -99,23 +99,37 @@ export async function loadPhoto(file) {
         const p = px(x, y);
         const dist = Math.abs(p[0] - bg[0]) + Math.abs(p[1] - bg[1]) + Math.abs(p[2] - bg[2]);
         const l = lumOf(p);
-        if (dist < 46 || l > bgLum * 0.93) continue;
+        if (dist < 38 || l > bgLum * 0.94) continue;
         cells[y * GRID + x] = 0;
         lums.push(l);
       }
     }
     if (!lums.length) return null;
-    // Stretch the subject's own brightness range over the 7 shades, so face details stay visible.
+    // Stretch the subject's own brightness range over the shades, so face details stay visible.
     lums.sort((a, b) => a - b);
-    const lo = lums[Math.floor(lums.length * 0.04)];
-    const hi = lums[Math.floor(lums.length * 0.96)];
+    const lo = lums[Math.floor(lums.length * 0.02)];
+    const hi = lums[Math.floor(lums.length * 0.98)];
     const span = Math.max(hi - lo, 0.08);
     for (let y = 0; y < GRID; y++) {
       for (let x = 0; x < GRID; x++) {
         if (cells[y * GRID + x] < 0) continue;
         const l = lumOf(px(x, y));
-        const d = Math.max(0, Math.min(1, (hi - l) / span));
-        cells[y * GRID + x] = Math.max(0, Math.min(6, Math.round(Math.pow(d, 0.85) * 6)));
+        // Local contrast around the pixel keeps eyes, brows and beard edges readable.
+        let around = 0;
+        let n = 0;
+        for (let dy = -1; dy <= 1; dy++) {
+          for (let dx = -1; dx <= 1; dx++) {
+            const xx = x + dx;
+            const yy = y + dy;
+            if (xx < 0 || yy < 0 || xx >= GRID || yy >= GRID) continue;
+            around += lumOf(px(xx, yy));
+            n++;
+          }
+        }
+        const detail = l - around / n;
+        const ld = Math.max(0, Math.min(1, l + detail * 0.9));
+        const d = Math.max(0, Math.min(1, (hi - ld) / span));
+        cells[y * GRID + x] = Math.max(0, Math.min(SHADES - 1, Math.round(Math.pow(d, 0.92) * (SHADES - 1))));
       }
     }
     return { cells };
@@ -129,10 +143,10 @@ function placeholderCells() {
   const cells = new Int8Array(GRID * GRID).fill(-1);
   for (let y = 0; y < GRID; y++) {
     for (let x = 0; x < GRID; x++) {
-      const dx = (x - 19.5) / 12.5;
-      const dy = (y - 21) / 15.5;
+      const dx = (x - (GRID - 1) / 2) / (GRID * 0.31);
+      const dy = (y - GRID * 0.52) / (GRID * 0.38);
       const r = dx * dx + dy * dy;
-      if (r < 1) cells[y * GRID + x] = Math.max(1, Math.min(6, Math.round((1 - r) * 7)));
+      if (r < 1) cells[y * GRID + x] = Math.max(1, Math.min(SHADES - 1, Math.round((1 - r) * SHADES)));
     }
   }
   return { cells };
@@ -144,11 +158,11 @@ export function build(card, ctx) {
 
   card.frame();
 
-  // ---------- Left: photo as a 40x40 grid of squares ----------
+  // ---------- Left: photo as a GRID x GRID grid of squares ----------
   const cells = (avatar || placeholderCells()).cells;
-  const pitch = 8.9;
-  const sq = 7.4;
-  const rx = 1.7;
+  const pitch = (card.h - 44) / GRID;
+  const sq = pitch * 0.84;
+  const rx = 1.8;
   const px0 = 46;
   const py0 = (card.h - GRID * pitch) / 2;
 
@@ -171,12 +185,13 @@ export function build(card, ctx) {
     .slice(0, 8);
   const cols = Math.max(1, letters.length) * 6 - 1;
   const rows = 7;
-  const regionX = 448;
+  const regionX = Math.round(px0 + GRID * pitch + 36);
   const regionW = card.w - regionX - 46;
   const p = Math.min(20, regionW / cols);
   const gx = regionX + (regionW - cols * p) / 2;
-  const gy = 96;
   const gridH = rows * p;
+  const blockH = gridH + 58 + 36 + 16;
+  const gy = Math.max(70, Math.round((card.h - blockH) / 2));
   const cell = p - 2.4;
   const crx = Math.min(3.4, p * 0.2);
 
@@ -198,7 +213,7 @@ export function build(card, ctx) {
       const on = lc < 5 && glyph[r][lc] === '1';
       const key = c + ',' + r;
       if (on) {
-        const shade = t.photo[3 + (hash('n' + key) % 4)]; // bright accent shades
+        const shade = t.photo[5 + (hash('n' + key) % 4)]; // bright accent shades
         const d = 1.65 + c * 0.028 + r * 0.004;
         card.add(card.rect(x, y, cell, cell, shade, crx, card.anim('pop', d)));
       } else {
@@ -225,7 +240,7 @@ export function build(card, ctx) {
   // ---------- Role and location ----------
   const cx = gx + (cols * p) / 2;
   const role = truncate(config.role || '', Math.floor(regionW / (MONO * 21)));
-  const roleY = gy + gridH + 60;
+  const roleY = gy + gridH + 58;
   if (role) {
     card.add(
       card.text(role, cx, roleY, { size: 21, weight: 700, anchor: 'middle', kind: 'fadeup', delay: 2.75 })
