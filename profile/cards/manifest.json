@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-12-20T19:42:35.115Z",
+  "sample": false,
+  "rows": [
+    [
+      {
+        "name": "header",
+        "alt": "Mohamed Aeraki — AI automation builder & digital infrastructure student, Fnideq, Morocco",
+        "layout": "full",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "about",
+        "alt": "About Mohamed Aeraki: a git log of what I am building",
+        "layout": "full",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "stack",
+        "alt": "Tech stack: Python, JavaScript, C, GDScript, Bash, FastAPI, React Native, Tailwind CSS, n8n, Flowise, Claude, Gemini, Godot 4, Blender, Linux, Cisco",
+        "layout": "full",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "stats",
+        "alt": "GitHub stats: 45 commits, 0 pull requests, 0 issues, 8 stars, 9 repos",
+        "layout": "half",
+        "href": null
+      },
+      {
+        "name": "languages",
+        "alt": "Most used languages: TypeScript 49%, Python 29%, CSS 11%, JavaScript 7%, PowerShell 3%, HTML 1%",
+        "layout": "half",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "streak",
+        "alt": "Contribution graph for the last year: 54 contributions, longest streak 2 days",
+        "layout": "full",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "projects-heading",
+        "alt": "Projects",
+        "layout": "full",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "project-1",
+        "alt": "evalkit — Zero-dependency Python LLM evaluation harness with regression diffing and Markdown / JSON reports.",
+        "layout": "half",
+        "href": null
+      },
+      {
+        "name": "project-2",
+        "alt": "Dead Clock — First-person analog horror game in Godot 4, with 3D assets scripted in Blender via Python.",
+        "layout": "half",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "project-3",
+        "alt": "FRIDAY — A gesture-controlled spatial OS concept for AI glasses. Software first.",
+        "layout": "half",
+        "href": null
+      },
+      {
+        "name": "project-4",
+        "alt": "The Vendor — An AI tool directory with paid placements, built with React and Tailwind.",
+        "layout": "half",
+        "href": null
+      }
+    ],
+    [
+      {
+        "name": "link-1",
+        "alt": "Instagram — https://instagram.com/techone.dev",
+        "layout": "button",
+        "href": "https://instagram.com/techone.dev"
+      },
+      {
+        "name": "link-2",
+        "alt": "Portfolio — https://subtle-cascaron-0a9490.netlify.app",
+        "layout": "button",
+        "href": "https://subtle-cascaron-0a9490.netlify.app"
+      },
+      {
+        "name": "link-3",
+        "alt": "Khamsat — https://khamsat.com/user/mecyberx",
+        "layout": "button",
+        "href": "https://khamsat.com/user/mecyberx"
+      }
+    ],
+    [
+      {
+        "name": "footer",
+        "alt": "git push origin main — everything up-to-date",
+        "layout": "full",
+        "href": null
+      }
+    ]
+  ]
+}

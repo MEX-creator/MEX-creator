@@ -1,0 +1,101 @@
+{
+  "username": "MEX-creator",
+  "headerName": "AERAKI",
+  "name": "Mohamed Aeraki",
+  "role": "AI automation builder & digital infrastructure student",
+  "location": "Fnideq, Morocco",
+  "about": [
+    {
+      "message": "Building a Gemini-routed Claude Code CLI to cut AI token costs",
+      "date": "today"
+    },
+    {
+      "message": "Learning Cisco networking: VLANs, OSPF and AAA at ISMO OFPPT",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped FRIDAY: a gesture-controlled spatial OS concept",
+      "date": "last month"
+    },
+    {
+      "message": "Started TSID at OFPPT and the 1337 / 42 Piscine",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "C", "icon": "c" },
+    { "name": "GDScript", "icon": "godotengine" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "React Native", "icon": "react" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "n8n", "icon": "n8n" },
+    { "name": "Flowise", "icon": "flowise" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Gemini", "icon": "googlegemini" },
+    { "name": "Godot 4", "icon": "godotengine" },
+    { "name": "Blender", "icon": "blender" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Cisco", "icon": "cisco" }
+  ],
+  "projects": [
+    {
+      "name": "evalkit",
+      "url": "",
+      "description": "Zero-dependency Python LLM evaluation harness with regression diffing and Markdown / JSON reports.",
+      "language": "Python",
+      "color": "#3572A5",
+      "tags": ["Python", "LLM", "CLI"]
+    },
+    {
+      "name": "Dead Clock",
+      "url": "",
+      "description": "First-person analog horror game in Godot 4, with 3D assets scripted in Blender via Python.",
+      "language": "GDScript",
+      "color": "#355570",
+      "tags": ["Godot 4", "Blender", "Game"]
+    },
+    {
+      "name": "FRIDAY",
+      "url": "",
+      "description": "A gesture-controlled spatial OS concept for AI glasses. Software first.",
+      "language": "JavaScript",
+      "color": "#F7DF1E",
+      "tags": ["AI", "Spatial OS", "Concept"]
+    },
+    {
+      "name": "The Vendor",
+      "url": "",
+      "description": "An AI tool directory with paid placements, built with React and Tailwind.",
+      "language": "JavaScript",
+      "color": "#F7DF1E",
+      "tags": ["React", "Tailwind", "Web"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/techone.dev"
+    },
+    {
+      "label": "Portfolio",
+      "icon": "globe",
+      "url": "https://subtle-cascaron-0a9490.netlify.app"
+    },
+    {
+      "label": "Khamsat",
+      "icon": "bag",
+      "url": "https://khamsat.com/user/mecyberx"
+    }
+  ],
+  "github": {
+    "commits": true,
+    "prs": true,
+    "issues": true,
+    "stars": true,
+    "repos": true
+  }
+}
