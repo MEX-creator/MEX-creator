@@ -1,5 +1,6 @@
 {
   "username": "MEX-creator",
+  "hideLanguages": ["TypeScript", "JavaScript", "CSS", "C"],
   "headerName": "AERAKI",
   "name": "Mohamed Aeraki",
   "role": "AI automation builder & digital infrastructure student",
@@ -24,13 +25,10 @@
   ],
   "stack": [
     { "name": "Python", "icon": "python" },
-    { "name": "JavaScript", "icon": "javascript" },
-    { "name": "C", "icon": "c" },
     { "name": "GDScript", "icon": "godotengine" },
     { "name": "Bash", "icon": "gnubash" },
     { "name": "FastAPI", "icon": "fastapi" },
     { "name": "React Native", "icon": "react" },
-    { "name": "Tailwind CSS", "icon": "tailwindcss" },
     { "name": "n8n", "icon": "n8n" },
     { "name": "Flowise", "icon": "flowise" },
     { "name": "Claude", "icon": "claude" },

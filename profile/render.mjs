@@ -108,7 +108,10 @@ add({
   h: 420,
   T: 12,
   layout: 'half',
-  alt: `Most used languages: ${(data.languages || []).map((l) => `${l.name} ${Math.round(l.percent)}%`).join(', ')}`,
+  alt: `Most used languages: ${languages
+    .visibleLanguages(data, config)
+    .map((l) => `${l.name}`)
+    .join(', ')}`,
   build: languages.build,
 });
 

@@ -1,7 +1,12 @@
 import { contrast, mix, truncate } from '../util.mjs';
 
-export function languageColors(data, theme) {
-  const langs = (data.languages || []).filter((l) => l && l.name).map((l) => ({ ...l }));
+export function visibleLanguages(data, config) {
+  const hide = new Set(((config && config.hideLanguages) || []).map((n) => String(n).toLowerCase()));
+  return (data.languages || []).filter((l) => l && l.name && !hide.has(String(l.name).toLowerCase()));
+}
+
+export function languageColors(data, theme, config) {
+  const langs = visibleLanguages(data, config).map((l) => ({ ...l }));
   if (!langs.length) return { langs: [], counts: [], colors: [] };
   const totalPct = langs.reduce((s, l) => s + (Number(l.percent) || 0), 0) || 100;
   const norm = langs.map((l) => ((Number(l.percent) || 0) / totalPct) * 100);
@@ -24,7 +29,7 @@ export function languageColors(data, theme) {
   return { langs, counts, colors };
 }
 
-export function build(card, { data, sample }) {
+export function build(card, { data, sample, config }) {
   const t = card.theme;
   const w = card.w;
   card.frame();
@@ -35,7 +40,7 @@ export function build(card, { data, sample }) {
   );
   if (sample) card.samplePill(0.6);
 
-  const { langs, counts, colors } = languageColors(data, t);
+  const { langs, counts, colors } = languageColors(data, t, config);
 
   // 10x10 grid: 100 squares, each square is 1%.
   const sqSize = 26;

@@ -14,21 +14,21 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
-<img alt="Tech stack: Python, JavaScript, C, GDScript, Bash, FastAPI, React Native, Tailwind CSS, n8n, Flowise, Claude, Gemini, Godot 4, Blender, Linux, Cisco" src="profile/cards/stack-light.svg" width="100%">
+<img alt="Tech stack: Python, GDScript, Bash, FastAPI, React Native, n8n, Flowise, Claude, Gemini, Godot 4, Blender, Linux, Cisco" src="profile/cards/stack-light.svg" width="100%">
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-<img alt="GitHub stats: 47 commits, 0 pull requests, 0 issues, 8 stars, 10 repos" src="profile/cards/stats-light.svg" width="49%">
+<img alt="GitHub stats: 45 commits, 0 pull requests, 0 issues, 8 stars, 9 repos" src="profile/cards/stats-light.svg" width="49%">
 </picture> <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-<img alt="Most used languages: TypeScript 46%, Python 27%, JavaScript 14%, CSS 10%, PowerShell 3%, HTML 1%" src="profile/cards/languages-light.svg" width="49%">
+<img alt="Most used languages: Python, PowerShell, HTML" src="profile/cards/languages-light.svg" width="49%">
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-<img alt="Contribution graph for the last year: 57 contributions, longest streak 2 days" src="profile/cards/streak-light.svg" width="100%">
+<img alt="Contribution graph for the last year: 54 contributions, longest streak 2 days" src="profile/cards/streak-light.svg" width="100%">
 </picture>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg">
