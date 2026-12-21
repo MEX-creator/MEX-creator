@@ -402,6 +402,7 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monosp
 <rect x="911" y="197" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.966s"/>
 <rect x="911" y="214" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.972s"/>
 <rect x="928" y="112" width="13" height="13" rx="3" fill="#5A0D12" class="pop" style="animation-delay:0.952s"/>
+<rect x="928" y="129" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.958s"/>
 <rect x="953" y="100" width="1.5" height="196" fill="#2E1A1C" opacity="0.9"/>
 <g transform="translate(971,0)"><text x="0" y="110" font-size="12" font-weight="400" fill="#A98F8B" letter-spacing="1.5" class="fade" style="animation-delay:2.300s">TOTAL CONTRIBUTIONS</text><text x="0" y="137" font-size="24" font-weight="700" fill="#FBF3EC" class="fadeup" style="animation-delay:2.380s">59</text><text x="0" y="156" font-size="12" font-weight="400" fill="#A98F8B" class="fade" style="animation-delay:2.440s">in the last year</text></g>
 <g transform="translate(971,0)"><text x="0" y="182" font-size="12" font-weight="400" fill="#A98F8B" letter-spacing="1.5" class="fade" style="animation-delay:2.460s">CURRENT STREAK</text><text x="0" y="209" font-size="24" font-weight="700" fill="#FBF3EC" class="fadeup" style="animation-delay:2.540s">1 day</text><text x="0" y="228" font-size="12" font-weight="400" fill="#A98F8B" class="fade" style="animation-delay:2.600s">Dec 20 – Dec 20, 2026</text></g>
