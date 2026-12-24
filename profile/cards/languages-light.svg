@@ -73,7 +73,7 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monosp
 <rect x="198" y="220" width="26" height="26" rx="5" fill="#7355dd" class="pop" style="animation-delay:1.465s"/>
 <rect x="230" y="220" width="26" height="26" rx="5" fill="#7355dd" class="pop" style="animation-delay:1.492s"/>
 <rect x="262" y="220" width="26" height="26" rx="5" fill="#7355dd" class="pop" style="animation-delay:1.519s"/>
-<rect x="294" y="220" width="26" height="26" rx="5" fill="#7355dd" class="pop" style="animation-delay:1.546s"/>
+<rect x="294" y="220" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:1.546s"/>
 <rect x="326" y="220" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:1.573s"/>
 <rect x="38" y="252" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:1.600s"/>
 <rect x="70" y="252" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:1.627s"/>
@@ -105,7 +105,7 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monosp
 <rect x="262" y="316" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:2.329s"/>
 <rect x="294" y="316" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:2.356s"/>
 <rect x="326" y="316" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:2.383s"/>
-<rect x="38" y="348" width="26" height="26" rx="5" fill="#3572A5" class="pop" style="animation-delay:2.410s"/>
+<rect x="38" y="348" width="26" height="26" rx="5" fill="#012456" class="pop" style="animation-delay:2.410s"/>
 <rect x="70" y="348" width="26" height="26" rx="5" fill="#012456" class="pop" style="animation-delay:2.437s"/>
 <rect x="102" y="348" width="26" height="26" rx="5" fill="#012456" class="pop" style="animation-delay:2.464s"/>
 <rect x="134" y="348" width="26" height="26" rx="5" fill="#012456" class="pop" style="animation-delay:2.491s"/>
@@ -127,13 +127,13 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monosp
 <rect x="326" y="380" width="26" height="26" rx="5" fill="#e34c26" class="pop" style="animation-delay:2.923s"/>
 <rect x="392" y="92" width="14" height="14" rx="3.5" fill="#7355dd" class="pop" style="animation-delay:2.050s"/>
 <text x="416" y="104" font-size="15" font-weight="400" fill="#1E0B0C" class="fadeup" style="animation-delay:2.120s">C#</text>
-<text x="592" y="104" font-size="15" font-weight="700" fill="#1E0B0C" text-anchor="end" class="fadeup" style="animation-delay:2.160s">49%</text>
+<text x="592" y="104" font-size="15" font-weight="700" fill="#1E0B0C" text-anchor="end" class="fadeup" style="animation-delay:2.160s">48%</text>
 <rect x="392" y="126" width="14" height="14" rx="3.5" fill="#3572A5" class="pop" style="animation-delay:2.120s"/>
 <text x="416" y="138" font-size="15" font-weight="400" fill="#1E0B0C" class="fadeup" style="animation-delay:2.190s">Python</text>
 <text x="592" y="138" font-size="15" font-weight="700" fill="#1E0B0C" text-anchor="end" class="fadeup" style="animation-delay:2.230s">32%</text>
 <rect x="392" y="160" width="14" height="14" rx="3.5" fill="#012456" class="pop" style="animation-delay:2.190s"/>
 <text x="416" y="172" font-size="15" font-weight="400" fill="#1E0B0C" class="fadeup" style="animation-delay:2.260s">PowerShell</text>
-<text x="592" y="172" font-size="15" font-weight="700" fill="#1E0B0C" text-anchor="end" class="fadeup" style="animation-delay:2.300s">18%</text>
+<text x="592" y="172" font-size="15" font-weight="700" fill="#1E0B0C" text-anchor="end" class="fadeup" style="animation-delay:2.300s">19%</text>
 <rect x="392" y="194" width="14" height="14" rx="3.5" fill="#e34c26" class="pop" style="animation-delay:2.260s"/>
 <text x="416" y="206" font-size="15" font-weight="400" fill="#1E0B0C" class="fadeup" style="animation-delay:2.330s">HTML</text>
 <text x="592" y="206" font-size="15" font-weight="700" fill="#1E0B0C" text-anchor="end" class="fadeup" style="animation-delay:2.370s">1%</text>
