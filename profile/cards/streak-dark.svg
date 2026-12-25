@@ -37,7 +37,6 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monosp
 <text x="741" y="100" font-size="12" font-weight="400" fill="#A98F8B" class="fade" style="animation-delay:0.610s">Oct</text>
 <text x="809" y="100" font-size="12" font-weight="400" fill="#A98F8B" class="fade" style="animation-delay:0.650s">Nov</text>
 <text x="894" y="100" font-size="12" font-weight="400" fill="#A98F8B" class="fade" style="animation-delay:0.700s">Dec</text>
-<rect x="44" y="163" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.138s"/>
 <rect x="44" y="180" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.144s"/>
 <rect x="44" y="197" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.150s"/>
 <rect x="44" y="214" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.156s"/>
@@ -403,6 +402,7 @@ text{font-family:'JBM','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monosp
 <rect x="928" y="146" width="13" height="13" rx="3" fill="#5A0D12" class="pop" style="animation-delay:0.964s"/>
 <rect x="928" y="163" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.970s"/>
 <rect x="928" y="180" width="13" height="13" rx="3" fill="#5A0D12" class="pop" style="animation-delay:0.976s"/>
+<rect x="928" y="197" width="13" height="13" rx="2.5" fill="#24100F" class="pop" style="animation-delay:0.982s"/>
 <rect x="953" y="100" width="1.5" height="196" fill="#2E1A1C" opacity="0.9"/>
 <g transform="translate(971,0)"><text x="0" y="110" font-size="12" font-weight="400" fill="#A98F8B" letter-spacing="1.5" class="fade" style="animation-delay:2.300s">TOTAL CONTRIBUTIONS</text><text x="0" y="137" font-size="24" font-weight="700" fill="#FBF3EC" class="fadeup" style="animation-delay:2.380s">85</text><text x="0" y="156" font-size="12" font-weight="400" fill="#A98F8B" class="fade" style="animation-delay:2.440s">in the last year</text></g>
 <g transform="translate(971,0)"><text x="0" y="182" font-size="12" font-weight="400" fill="#A98F8B" letter-spacing="1.5" class="fade" style="animation-delay:2.460s">CURRENT STREAK</text><text x="0" y="209" font-size="24" font-weight="700" fill="#FBF3EC" class="fadeup" style="animation-delay:2.540s">1 day</text><text x="0" y="228" font-size="12" font-weight="400" fill="#A98F8B" class="fade" style="animation-delay:2.600s">Dec 24 – Dec 24, 2026</text></g>
